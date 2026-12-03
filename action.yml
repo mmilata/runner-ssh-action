@@ -1,5 +1,5 @@
-name: 'SSH server'
-description: 'Run sshd in the job environment for interactive debugging, reachable as a Tor onion service'
+name: 'Start sshd onion service'
+description: 'Run sshd in the job environment for interactive debugging, reachable as a Tor onion service.'
 inputs:
   minutes:
     description: 'How long to keep sshd running'
